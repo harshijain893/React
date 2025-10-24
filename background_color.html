@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body 
+        {
+            height:100vh;
+        display:flex;
+        justify-content: center;
+        align-items: center;
+       
+        }
+     #red 
+    {
+        width:50px;
+        height:50px;
+        background-color:red;
+
+    }
+       #blue
+    {
+        width:50px;
+        height:50px;
+        background-color:blue;
+
+    }
+       #green
+    {
+        width:50px;
+        height:50px;
+        background-color:green;
+
+    }
+       #purple
+    {
+        width:50px;
+        height:50px;
+        background-color:purple;
+
+    }
+       #pink
+    {
+        width:50px;
+        height:50px;
+        background-color:pink;
+
+    }
+    .h 
+    {
+        border: 2px solid black;
+    }
+    </style>
+</head>
+<body id="root">
+    
+    <div id="red" class="h"></div>
+     <div id="blue" class="h"></div>
+      <div id="green" class="h"></div>
+       <div id="purple" class="h"></div>
+        <div id="pink" class="h"></div>
+        <script>
+          
+           const  result=document.getElementById("root");
+              result.addEventListener("click",function(event){
+                console.log(event);
+                const color=event.target.id;
+                console.log(color);
+                document.body.style.backgroundColor=color;
+              });
+        </script>
+</body>
+</html>
+  <!-- const element1=document.getElementById("red");
+            const element2=document.getElementById("blue");
+            const element3=document.getElementById("green");
+            const element4=document.getElementById("purple");
+            const element5=document.getElementById("pink");
+            const body=document.getElementById("bd");
+           element1.addEventListener("click",function(){
+          body.style.backgroundColor="red";
+           });
+             element2.addEventListener("click",function(){
+          body.style.backgroundColor="blue";
+           });
+             element3.addEventListener("click",function(){
+          body.style.backgroundColor="green";
+           });
+             element4.addEventListener("click",function(){
+          body.style.backgroundColor="purple";
+           });
+             element5.addEventListener("click",function(){
+          body.style.backgroundColor="pink";
+           }); -->  <!-- const element1=document.getElementById("red");
+            const element2=document.getElementById("blue");
+            const element3=document.getElementById("green");
+            const element4=document.getElementById("purple");
+            const element5=document.getElementById("pink");
+            const body=document.getElementById("bd");
+           element1.addEventListener("click",function(){
+          body.style.backgroundColor="red";
+           });
+             element2.addEventListener("click",function(){
+          body.style.backgroundColor="blue";
+           });
+             element3.addEventListener("click",function(){
+          body.style.backgroundColor="green";
+           });
+             element4.addEventListener("click",function(){
+          body.style.backgroundColor="purple";
+           });
+             element5.addEventListener("click",function(){
+          body.style.backgroundColor="pink";
+           }); -->

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>React via CDN Example</title>
+</head>
+<body>
+  <div id="root"></div>
+
+  <!-- React and ReactDOM via CDN -->
+  <script src="https://unpkg.com/react@18/umd/react.development.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js" crossorigin></script>
+
+  <!-- Your JS -->
+  <script>
+ 
+   const element=React.createElement('h1',null,'Hello, React via CDN!');
+
+   const element2=React.createElement('p',null,'This is a paragraph rendered using React.');
+   const container=React.createElement('div',{style:{color:'blue'}},element,element2);
+    const root=ReactDOM.createRoot(document.getElementById('root'));
+    root.render(container);
+  </script>
+</body>
+</html>

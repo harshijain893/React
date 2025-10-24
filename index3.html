@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <style>
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #f2f2f2;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            width: 45vw;
+            height: 45vh;
+            background-color: teal;
+            border: 2px solid black;
+            border-radius: 10px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            gap: 10px;
+            padding: 20px;
+        }
+
+        input, textarea, button {
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+
+        input, textarea {
+            width: 80%;
+        }
+
+        button {
+            background-color: black;
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: white;
+            color: black;
+        }
+
+        textarea {
+            resize: none;
+            height: 50px;
+            text-align: center;
+            font-size: 1.2rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Calculator</h1>
+        <input type="number" id="first" placeholder="Enter first number">
+        <input type="number" id="second" placeholder="Enter second number">
+        <button id="add">Add</button>
+        <textarea id="result" placeholder="Result" readonly></textarea>
+    </div>
+
+    <script>
+        // Get elements
+        const ele1 = document.getElementById('first');
+        const ele2 = document.getElementById('second');
+        const res = document.getElementById('result');
+        const addBtn = document.getElementById('add');
+
+        // Add event listener to button
+        addBtn.addEventListener('click', () => {
+            const num1 = Number(ele1.value);
+            const num2 = Number(ele2.value);
+
+            if (ele1.value === "" || ele2.value === "") {
+                res.value = "Please enter both numbers!";
+                return;
+            }
+
+            const ans = num1 + num2;
+            res.value = `Sum: ${ans}`;
+        });
+    </script>
+</body>
+</html>

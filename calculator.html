@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    div {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background-color: teal;
+      height: 45vh;
+      width: 50vw;
+      position: relative;
+      gap: 10px;
+      border: 2px solid black;
+    }
+
+    h1 {
+      font-size: 24px;
+      color: white;
+    }
+
+    #num1, #num2 {
+      padding: 3px;
+      border: none;
+      border-radius: 5px;
+      font-size: 1rem;
+      width: 80%;
+    }
+
+    #result {
+      margin-top: 15px;
+      font-size: 18px;
+      color: white;
+    }
+
+    button {
+      padding: 8px 16px;
+      font-size: 16px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div>
+    <h1>Calculator</h1>
+    <input type="number" id="num1" placeholder="Enter first number">
+    <input type="number" id="num2" placeholder="Enter second number">
+    <button id="addBtn">Add</button>
+    <div id="result">Result is: </div>
+  </div>
+
+  <script>
+    const ele1 = document.getElementById('num1');
+    const ele2 = document.getElementById('num2');
+    const resultBtn = document.getElementById('addBtn');
+    const resultDiv = document.getElementById('result');
+
+    resultBtn.addEventListener('click', () => {
+      const num1 = Number(ele1.value);
+      const num2 = Number(ele2.value);
+
+      // handle empty inputs gracefully
+      if (isNaN(num1) || isNaN(num2)) {
+        resultDiv.textContent = "Please enter valid numbers!";
+        return;
+      }
+
+      const sum = num1 + num2;
+      resultDiv.textContent = `Result is: ${sum}`;
+    });
+  </script>
+</body>
+</html>
